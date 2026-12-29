@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stufftodo.info/sitemap.xml
